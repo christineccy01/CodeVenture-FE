@@ -1,0 +1,8 @@
+.upAndDown {
+    animation: upAndDown 2s ease;
+  }
+  
+  @keyframes upAndDown {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-15px); }
+  }

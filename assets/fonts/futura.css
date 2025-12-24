@@ -1,0 +1,10 @@
+@font-face {
+    font-family: Futura;
+    src: url("Futura_Medium.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: Futura;
+    font-weight: bold;
+    src: url("Futura_Bold.ttf") format("truetype");
+}
